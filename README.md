@@ -1,7 +1,9 @@
 ```text
 +-----------------------------------------------------------------------------+
+
 |  briahne@ksu-netsec: ~                                              [_][O][X] |
 +-----------------------------------------------------------------------------+
+
 |                                                                             |
 |   ____  ____  ___    _    _   _ _   _ _____                                 |
 |  | __ )|  _ \|_ _|  / \  | | | | \ | | ____|                                |
@@ -38,6 +40,13 @@ Information Technology student at Kisii University (KSU) focused on network engi
 * **GitHub:** `github.com/Briahne`
 * **Location:** Kisii, Kenya
 * **Status:** Open to collaborations, hackathons, and freelance Python tasks
-* ### `// CONTRIBUTION_SNAKE`
+
+### `// CONTRIBUTION_SNAKE`
 ![Snake animation](https://githubusercontent.com)
+
+
+
+
+
+
 
