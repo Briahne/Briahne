@@ -1,7 +1,9 @@
 ![Header](./banner.svg)
 
 ### `// ABOUT`
-I am a first-year **Information Technology** student at **Kisii University (KSU)** building a career in **Network Engineering, Systems Administration, and Infrastructure Security**. I use **Python** and **Linux** to automate repetitive tasks, parse web data, and understand how packets move across networks.
+**Information Technology** student at **Kisii University (KSU)**
+**Network Engineering, Systems Administration, and Infrastructure Security**.
+**Python** and **Linux**
 
 ![Tech Stack](./skills.svg)
 
