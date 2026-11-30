@@ -31,9 +31,6 @@ Information Technology student at Kisii University (KSU) focused on network engi
 ```text
 * Network Lab      -> Practicing subnetting, Linux server administration, and packet inspection
 * Python Scripts   -> Building web scrapers (BeautifulSoup4) and basic network socket tools
-### `// CONTRIBUTION_SNAKE`
-![Snake animation](https://githubusercontent.com)
-
 * Freelance & Gigs -> Available for Python automation scripts and structured data extraction
 ```
 
@@ -41,3 +38,6 @@ Information Technology student at Kisii University (KSU) focused on network engi
 * **GitHub:** `github.com/Briahne`
 * **Location:** Kisii, Kenya
 * **Status:** Open to collaborations, hackathons, and freelance Python tasks
+* ### `// CONTRIBUTION_SNAKE`
+![Snake animation](https://githubusercontent.com)
+
