@@ -1,0 +1,15 @@
+<svg width="850" height="235" viewBox="0 0 850 235" xmlns="http://w3.org">
+  <rect width="850" height="235" rx="4" fill="#0A0E17" stroke="#1E293B" stroke-width="2"/>
+  
+  <text x="25" y="34" fill="#38BDF8" font-family="monospace" font-size="14" font-weight="bold">briahne@net:~$ ./check_stack.sh --verbose</text>
+  <line x1="25" y1="46" x2="825" y2="46" stroke="#1E293B" stroke-width="1"/>
+
+  <text x="25" y="74" fill="#64748B" font-family="monospace" font-size="13">SERVICE / PROTOCOL       STATUS       TOOLS &amp; CAPABILITIES</text>
+  
+  <text x="25" y="104" fill="#E2E8F0" font-family="monospace" font-size="14">[01] NETWORKING          <tspan fill="#38BDF8">[ ONLINE ]</tspan>   TCP/IP, Routing &amp; Switching, Packet Flow, Wireshark</text>
+  <text x="25" y="132" fill="#E2E8F0" font-family="monospace" font-size="14">[02] SYSTEMS ADMIN       <tspan fill="#38BDF8">[ ONLINE ]</tspan>   Linux CLI, Bash Scripting, PowerShell, Server Config</text>
+  <text x="25" y="160" fill="#E2E8F0" font-family="monospace" font-size="14">[03] PYTHON AUTOMATION   <tspan fill="#38BDF8">[ ONLINE ]</tspan>   Python 3.13, Socket Programming, Web Scraping (BS4)</text>
+  <text x="25" y="188" fill="#E2E8F0" font-family="monospace" font-size="14">[04] SECURITY &amp; OPS      <tspan fill="#38BDF8">[ ACTIVE ]</tspan>   Network Hardening, Traffic Analysis, Git Version Control</text>
+
+  <text x="25" y="218" fill="#38BDF8" font-family="monospace" font-size="13">&gt; System ready. Open for network engineering internships &amp; Python scripting work.</text>
+</svg>
